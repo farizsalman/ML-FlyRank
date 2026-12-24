@@ -1,0 +1,38 @@
+[
+  {
+    "design": "Random March",
+    "n": 13325,
+    "clients": 30,
+    "overlap": 30,
+    "base_rate": 0.2480300188,
+    "rule_P20": 0.25,
+    "hits": 8,
+    "model_P20": 0.4,
+    "dummy_F1": 0.1416662185,
+    "macro_F1": 0.2855484364
+  },
+  {
+    "design": "Grouped March",
+    "n": 13325,
+    "clients": 7,
+    "overlap": 0,
+    "base_rate": 0.2381238274,
+    "rule_P20": 0.25,
+    "hits": 10,
+    "model_P20": 0.5,
+    "dummy_F1": 0.1360085227,
+    "macro_F1": 0.2800703014
+  },
+  {
+    "design": "Grouped April",
+    "n": 12429,
+    "clients": 7,
+    "overlap": 0,
+    "base_rate": 0.6473569877,
+    "rule_P20": 0.25,
+    "hits": 13,
+    "model_P20": 0.65,
+    "dummy_F1": 0.1021192138,
+    "macro_F1": 0.1950660082
+  }
+]
