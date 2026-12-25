@@ -1,0 +1,82 @@
+{
+  "project": "Content Action Playbook",
+  "model": "Multiclass Logistic Regression",
+  "training_period": "2026-03",
+  "recommendation_period": "2026-04",
+  "feature_cutoff": "2026-04-20",
+  "review_capacity": 20,
+  "eligible_webpages": 14868,
+  "evaluation_webpages": 12429,
+  "held_out_clients": 7,
+  "outcome_coverage": 0.835956416464891,
+  "top20_observable_outcomes": 20,
+  "top20_missing_outcomes": 0,
+  "top20_observed_declines": 13,
+  "precision_at_20": 0.65,
+  "precision_lower_bound": 0.65,
+  "precision_upper_bound": 0.65,
+  "top20_reason_distribution": {
+    "FALLING": 1,
+    "RISING": 12,
+    "IN_BAND": 7
+  },
+  "largest_client_share": 0.9,
+  "assumed_minutes_per_review": 10,
+  "estimated_review_minutes": 200,
+  "decline_base_rate_change_pp": 40.923316029795956,
+  "week6_complete_outcome_validation": {
+    "Grouped March": {
+      "n": 13325,
+      "clients": 7,
+      "overlap": 0,
+      "base_rate": 0.23812382739212007,
+      "rule_P20": 0.25,
+      "hits": 10,
+      "model_P20": 0.5,
+      "dummy_F1": 0.13600852272727273,
+      "macro_F1": 0.2800703013791961,
+      "gap_pp": 26.18761726078799
+    },
+    "Grouped April": {
+      "n": 12429,
+      "clients": 7,
+      "overlap": 0,
+      "base_rate": 0.6473569876900797,
+      "rule_P20": 0.25,
+      "hits": 13,
+      "model_P20": 0.65,
+      "dummy_F1": 0.10211921377809079,
+      "macro_F1": 0.19506600818423653,
+      "gap_pp": 0.26430123099203673
+    }
+  },
+  "monitoring": [
+    {
+      "Measure": "Decline base rate change",
+      "Observed": "+40.92 pp",
+      "Threshold": "Absolute change >= 10 pp",
+      "Status": "Investigate"
+    },
+    {
+      "Measure": "Outcome coverage",
+      "Observed": "83.60%",
+      "Threshold": "Below 90%",
+      "Status": "Investigate"
+    },
+    {
+      "Measure": "Missing top-20 outcomes",
+      "Observed": "0",
+      "Threshold": "Above zero",
+      "Status": "Within threshold"
+    },
+    {
+      "Measure": "Largest client share",
+      "Observed": "90.00%",
+      "Threshold": "Above 50%",
+      "Status": "Investigate"
+    }
+  ],
+  "human_review_required": true,
+  "automatic_retraining": false,
+  "deployment_status": "Experimental decision-support"
+}
