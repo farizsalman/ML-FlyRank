@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which 20 pages should a content team review first? | Salman Faris T</title>
+<meta name="description" content="A two-month study of search impression decline. A model beat a volume rule in both months, but April's higher precision tracked a rise in the underlying decline rate.">
+<meta name="author" content="Salman Faris T">
+<style>
+:root{--paper:#f9f8f3;--ink:#162e31;--muted:#506466;--teal:#006b61;--rust:#a44520;--line:#cfdbd4;--tint:#e6f0e9;--blue:#415b78}
+*{box-sizing:border-box}
+html{scroll-padding-top:22px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--teal);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+.wrap{width:min(1120px,90%);margin:auto}
+.mast, .line, .tabs, .legend, .identity{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.mast{justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--ink);font-size:14px;font-weight:650}
+.brand{display:flex;align-items:center;gap:10px}
+.mark{display:flex;height:23px;align-items:end;gap:3px}
+.mark b{background:var(--teal);width:5px;height:65%}.mark b:nth-child(2){height:100%}.mark b:last-child{height:45%;background:var(--rust)}
+.kicker, .num, .tag, .small{font:600 12px/1.45 ui-monospace,Consolas,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--teal)}
+.hero{padding:54px 0 35px;display:grid;grid-template-columns:1fr 245px;gap:40px;align-items:end}
+h1,h2,.big{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.038em;line-height:1.06;margin:0}
+h1{font-size:clamp(48px,6vw,79px);margin:16px 0 26px;max-width:840px}
+h2{font-size:clamp(32px,3.5vw,44px);margin:10px 0 22px}
+h3{font-size:20px;letter-spacing:-.02em;line-height:1.3;margin:26px 0 8px}
+p{margin:0 0 17px}
+.identity{font-size:15px;color:var(--muted);gap:8px 16px}.identity b{color:var(--ink)}
+aside.summary{border-left:1px solid var(--line);padding:0 0 0 27px;font-size:14px;line-height:1.5;color:var(--muted)}
+.big{font-size:55px;color:var(--teal);margin:5px 0 8px;display:block}
+.summary a{display:inline-block;margin-top:12px;font-weight:600}
+.abstract{display:grid;grid-template-columns:220px 1fr;gap:45px;padding:34px 38px;background:var(--tint);border-top:3px solid var(--teal)}
+.abstract p{font:21px/1.57 Georgia,serif;margin:0;max-width:760px}
+.abstract h2{margin:0;font-size:33px}
+.layout{display:grid;grid-template-columns:220px minmax(0,760px);gap:clamp(34px,7vw,90px);padding:12px 0 50px}
+nav{align-self:start;position:sticky;top:24px;margin-top:40px}
+nav a{display:block;color:var(--muted);font-size:14px;line-height:1.4;padding:8px 0;text-decoration:none}
+nav a[aria-current],nav a:hover{font-weight:650;color:var(--teal);text-decoration:underline}
+nav .small{display:block;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:8px}
+section{border-bottom:1px solid var(--line);padding:42px 0}
+section:last-child{border:0}
+main p,main li{max-width:70ch}
+.num{display:block;margin-bottom:9px}
+.lead{font:23px/1.5 Georgia,serif}
+strong{font-weight:650}
+ul,ol{padding-left:22px}li{margin-bottom:10px;padding-left:4px}li::marker{color:var(--teal);font-weight:650}
+table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums;margin:18px 0}
+th,td{padding:11px 8px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+th:first-child,td:first-child, .left td,.left th{text-align:left;padding-left:0}
+thead th{color:var(--muted);font-size:13px;font-weight:600}
+caption{text-align:left;font-weight:650;padding-bottom:5px}
+code{font-size:.9em;overflow-wrap:anywhere}
+.note,figcaption, .foot{color:var(--muted);font-size:14px;line-height:1.55}
+.note{margin:10px 0 16px}
+.window{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:22px 0 12px}
+.window div{background:var(--tint);border-top:3px solid var(--teal);font-size:14px;padding:14px}
+.window div:last-child{background:#f6e8df;border-color:var(--rust)}
+.window b{display:block;font-size:16px}
+figure{margin:25px 0;background:#fff;border:1px solid var(--line);padding:25px 27px;border-radius:5px;break-inside:avoid}
+figure h3{margin:6px 0 11px;font-size:22px}
+figcaption{padding-top:15px;border-top:1px solid var(--line);margin-top:18px}
+.tabs{gap:0;margin:14px 0}
+button{border:1px solid var(--teal);font:600 13px system-ui;background:white;color:var(--teal);padding:8px 14px;cursor:pointer}
+button:first-child{border-radius:5px 0 0 5px}button:last-child{border-radius:0 5px 5px 0}
+button[aria-pressed=true]{background:var(--teal);color:white}
+[hidden]{display:none!important}
+.group{margin:18px 0 4px;font-size:15px}
+.barrow{display:grid;grid-template-columns:104px 1fr 70px;align-items:center;gap:12px;margin:8px 0;font-size:14px;font-variant-numeric:tabular-nums}
+.barrow b{text-align:right}.track{background:#eff3f0;height:15px}
+.track i{width:var(--w);display:block;background:var(--teal);height:100%}
+.rule i{background:var(--blue)}.rate i{background:repeating-linear-gradient(130deg,#a44520 0px,#a44520 4px,#c9714d 4px,#c9714d 6px)}
+.axis{display:flex;justify-content:space-between;margin:4px 82px 0 116px;color:var(--muted);font-size:12px}
+.callout{border-left:3px solid var(--rust);padding:6px 0 6px 20px;margin:22px 0;font:21px/1.45 Georgia,serif}
+.queue{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:17px 0}
+.queue span{text-align:center;font-weight:650;color:white;line-height:2.7;font-size:15px;background:var(--teal);border-radius:3px}
+.queue .f{background:var(--rust)}.queue .b{background:var(--blue)}
+.legend{gap:7px 17px;font-size:14px}.legend b{font-size:18px}
+.green{color:var(--teal)}.blue{color:var(--blue)}.rust{color:var(--rust)}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:9px 20px;font-size:15px;margin:20px 0}
+.links a{border-bottom:1px solid var(--line);padding:6px 0}
+.foot{border-top:1px solid var(--ink);padding:17px 0 36px;display:flex;justify-content:space-between;gap:10px}
+@media(max-width:880px){
+.hero{grid-template-columns:1fr;gap:24px;padding:36px 0 26px}
+aside.summary{border:0;border-top:1px solid var(--line);padding:12px 0 0;display:flex;align-items:center;gap:12px}
+.summary .big{font-size:36px;white-space:nowrap}.summary a,.summary .small{display:none}
+.abstract,.layout{grid-template-columns:minmax(0,1fr);gap:14px}.abstract{padding:24px}
+nav{position:static;margin:10px 0 0}nav a{display:inline-block;margin-right:16px;padding:5px 0}
+.layout{padding-bottom:10px}section{padding:29px 0}.wrap{max-width:740px}}
+@media(max-width:570px){
+body{font-size:16px}.mast{font-size:13px;gap:5px}.kicker,.small,.num{font-size:11px}
+h1{font-size:43px}.identity{font-size:13px}.abstract p,.lead{font-size:19px}.abstract{padding:20px}
+figure{padding:16px 12px}.barrow{grid-template-columns:82px 1fr 55px;font-size:12px;gap:6px}.axis{margin:0 61px 0 88px}
+.window div{padding:9px 6px;font-size:12px}.window b{font-size:13px}.queue{grid-template-columns:repeat(5,1fr)}
+td,th{padding:9px 3px;font-size:12px}thead th{font-size:11px} .links{grid-template-columns:1fr}
+.summary .big{font-size:32px}.summary{font-size:13px}.legend{font-size:13px}.foot{font-size:12px}}
+@media print{body{background:white;font-size:11pt;color:black}.wrap{width:100%}.layout,.hero,.abstract{display:block}nav,.tabs,.summary,.foot{display:none!important}section{padding:13px 0}h1{font-size:37pt}h2{font-size:21pt}h2,h3{break-after:avoid}figure,table{break-inside:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<header>
+<div class="mast"><div class="brand"><span class="mark" aria-hidden="true"><b></b><b></b><b></b></span>Search visibility study</div><a href="https://github.com/farizsalman/ML-FlyRank">View repository ↗</a></div>
+<div class="hero">
+<div><div class="kicker">FlyRank ML Internship · Freestyle research</div>
+<h1>Which 20 pages should a content team review first?</h1>
+<div class="identity"><b>Salman Faris T</b><span>March–April 2026 data</span><span>Search Console impressions</span></div></div>
+<aside class="summary"><div class="small">April · first 20 picks</div><span class="big">13 of 20</span><span>pages declined. A random set of 20 from pages with known outcomes would average <strong>12.95</strong>.</span><a href="#results">See the comparison ↓</a></aside>
+</div>
+</header>
+<div id="abstract" class="abstract"><h2>Abstract</h2>
+<p>Can a FlyRank content analyst identify more pages at risk of losing search visibility by using recent performance instead of reviewing the most visible pages first? I studied daily Google Search Console records from March and April 2026, reserving seven clients for evaluation. I ranked pages with logistic regression and compared the first 20 picks with a volume rule, defining decline as a drop of more than 20% in impressions over the next ten days. The model found 10 declines in March and 13 in April, versus five each month for the rule, yet April’s 65% precision barely exceeded the 64.74% decline rate among pages with known outcomes. I recommend a small human review pilot that checks for shared causes before editors spend time on individual pages.</p></div>
+<div class="layout">
+<nav aria-label="Sections"><span class="small">In this paper</span>
+<a href="#abstract">Abstract</a><a href="#problem">01 &nbsp; The decision</a><a href="#data">02 &nbsp; Data</a><a href="#method">03 &nbsp; Methodology</a><a href="#results">04 &nbsp; Results</a><a href="#limits">05 &nbsp; Limitations</a><a href="#actions">06 &nbsp; Recommendations</a><a href="#reproduce">07 &nbsp; Reproducibility</a><a href="#credit">08 &nbsp; Data credit</a></nav>
+<main>
+<section id="problem"><span class="num">01 / Introduction</span><h2>Twenty reviews, thousands of pages</h2>
+<p class="lead">Imagine opening a queue of 14,868 pages with enough time to investigate just 20. Where would you start?</p>
+<p>For a content team at FlyRank, one reasonable approach is to start with pages that have the most visibility to lose. In the March exploration, the highest-volume quarter of pages lost an average of 371 impressions, counting gains as zero loss. The lowest-volume quarter lost about 12. That makes volume useful when the concern is the <em>size</em> of a possible loss.</p>
+<p>I asked a different question. With a fixed review budget, how often will a selected page cross a defined threshold for decline? A page can lose many impressions and still fall short of that percentage threshold. This distinction matters when choosing what to optimize.</p>
+</section>
+<section id="data"><span class="num">02 / Data</span><h2>Twenty days of history, ten days of follow-up</h2>
+<p>The FlyRank internship warehouse release <code>v20260703</code> contains 78,835,655 rows in <code>fact_content_daily_performance</code>. I queried the March and April 2026 partitions with DuckDB, covering 20,266,108 daily records. Each row represents one client, page and reporting date. I checked that this combination was unique before aggregating.</p>
+<div class="window"><div><b>Days 1–10</b>Earlier impressions</div><div><b>Days 11–20</b>Recent impressions</div><div><b>Days 21–30</b>Outcome only</div></div>
+<p class="note">The simulated decision follows day 20, assuming those reports have arrived. Day 31 is excluded so the windows have equal lengths. June and the final-month sample remained unused.</p>
+<p>I required 20 distinct reporting days with Search Console availability explicitly true, nonnegative clicks and impressions, and at least ten impressions in each half. These checks reduce instability from very small denominators. For evaluation, all ten follow-up days also needed available, nonnegative impressions.</p>
+<table><caption>From daily records to client–page pairs</caption><thead><tr><th scope="col">Month</th><th scope="col">Daily rows</th><th scope="col">Eligible pairs</th><th scope="col">Known outcomes</th></tr></thead><tbody>
+<tr><th scope="row">March</th><td>9,841,378</td><td>66,008</td><td>62,182</td></tr>
+<tr><th scope="row">April</th><td>10,424,730</td><td>86,116</td><td>74,572</td></tr>
+</tbody></table>
+<p class="note">These totals cover all clients in each partition. The main comparison below uses only the seven clients held out from training.</p>
+</section>
+<section id="method"><span class="num">03 / Methodology</span><h2>Two ways to fill the same queue</h2>
+<p><strong>Volume rule.</strong> Rank by total impressions on days 1–20, highest first. The rule was fixed before modeling. Historical momentum gave mixed results during the initial signal check, so I left it out of the rule.</p>
+<p><strong>Model.</strong> I standardized five historical inputs using training data alone. They were total impressions, total clicks, click-through rate (100 × clicks / impressions), momentum (recent / earlier impressions − 1) and count of days with positive impressions. Active days had no variation in the March model audit. I retained the original specification for comparison.</p>
+<h3>What counted as a decline?</h3>
+<p>I compared impressions on days 21–30 with days 11–20. A drop greater than 20% counted as Decline. An increase greater than 20% counted as Recovery if historical momentum was below −20%, and Growth otherwise. All remaining observations, including the exact boundaries, were Stable.</p>
+<p>I trained a four-class model and sorted on its Decline score. Each method used the same pages and deterministic tie-breaking with pseudonymous keys. Those keys stayed out of the predictors. Precision@20 is the number of declines among the first 20 picks divided by 20.</p>
+<h3>Who was held out?</h3>
+<p>A March client-grouped split put 48,857 pages from 27 clients in development and 13,325 pages from seven other clients in evaluation. Five-fold grouped validation within development gave mean Precision@20 of 28% for logistic regression and 27% for random forest. I chose the simpler model given that small difference. I then applied the same March fit to April pages from the seven held-out clients.</p>
+<p><strong>Leakage check.</strong> Adding the future decline flag deliberately raised March Precision@20 from 50% to 100%. I discarded that run. Removing historical momentum in a separate test reduced precision to 35%. Momentum was available at the decision point, though it also helps define Recovery, which complicates interpretation of its importance.</p>
+</section>
+<section id="results"><span class="num">04 / Results</span><h2>Precision rose as declines became more common</h2>
+<p>The model found five more declines than the volume rule in March and eight more in April. To see how much of the task could be explained by prevalence alone, I also computed the decline rate across all pages with known outcomes in each evaluation set.</p>
+<figure>
+<div class="tag">Figure 1 · Held-out clients</div><h3>How often did the selected pages decline?</h3>
+<div class="tabs" hidden><button type="button" aria-pressed="true">Percent</button><button type="button" aria-pressed="false">Per 20 pages</button></div>
+<div id="bars" aria-live="polite">
+<div class="group"><strong>March</strong> · 13,325 pages</div>
+<div class="barrow">Model<div class="track"><i style="--w:50%"></i></div><b data-count="10">50%</b></div>
+<div class="barrow rule">Volume rule<div class="track"><i style="--w:25%"></i></div><b data-count="5">25%</b></div>
+<div class="barrow rate">Base rate<div class="track"><i style="--w:23.8124%"></i></div><b data-count="4.76">23.81%</b></div>
+<div class="group"><strong>April</strong> · 12,429 pages</div>
+<div class="barrow">Model<div class="track"><i style="--w:65%"></i></div><b data-count="13">65%</b></div>
+<div class="barrow rule">Volume rule<div class="track"><i style="--w:25%"></i></div><b data-count="5">25%</b></div>
+<div class="barrow rate">Base rate<div class="track"><i style="--w:64.7357%"></i></div><b data-count="12.95">64.74%</b></div>
+<div class="axis" aria-hidden="true"><span>0</span><span id="mid">50%</span><span id="end">100%</span></div>
+</div>
+<p class="note" id="unit">Model and volume bars show Precision@20. The striped bar shows the decline rate across the full evaluation set.</p>
+<figcaption>In April the model identified 13 declines, almost exactly the 12.95 expected from 20 random picks among pages with observed outcomes.</figcaption>
+</figure>
+<table><caption>Ranking and classification on identical evaluation sets</caption>
+<thead><tr><th scope="col">Month</th><th scope="col">Model hits</th><th scope="col">Rule hits</th><th scope="col">Model − base rate</th><th scope="col">Macro F1</th></tr></thead>
+<tbody><tr><th scope="row">March</th><td>10/20</td><td>5/20</td><td>+26.19 pp</td><td>0.2801</td></tr>
+<tr><th scope="row">April</th><td>13/20</td><td>5/20</td><td>+0.26 pp</td><td>0.1951</td></tr></tbody></table>
+<p class="note">pp = percentage points. Macro F1 averages the four class-specific F1 scores equally. The volume rule only ranks pages.</p>
+<p>All seven April misses were Stable. One page lost 19.89% of its impressions, just short of the cutoff. Another gained 9.46%. A reviewer would have good reason to treat these cases differently even though they shared a label.</p>
+<h3>Would the result hold without knowing which outcomes were available?</h3>
+<p>I rebuilt April’s queue from history alone and froze the order before checking outcomes. All 20 selected pages had complete follow-up, and 13 declined. Across the full queue, however, 2,439 of 14,868 pages lacked complete follow-up. The decline rate for that entire queue remains unknown.</p>
+</section>
+<section id="limits"><span class="num">05 / Limitations</span><h2>One client accounted for 18 of 20 picks</h2>
+<p>Only three of seven held-out clients appeared in April’s first 20. A shared reporting incident or a change in demand could affect many pages together. The result says little about review quality for the four unrepresented clients.</p>
+<ul>
+<li><strong>Small batches.</strong> One page changes Precision@20 by five percentage points. The 0.26-point April gap offers little evidence of a repeatable advantage over random selection.</li>
+<li><strong>Limited coverage.</strong> Complete follow-up was available for 83.60% of the April queue. Low-volume and newly published pages may also fail the history requirements. The random expectation applies only to the observed subset.</li>
+<li><strong>Limited time span.</strong> March informed exploratory work and model development. April is one later observation window. More months are needed to assess stability.</li>
+<li><strong>Different decisions.</strong> A decline score ranks review priority. Its calibration remains untested. The study cannot identify a ranking mechanism, diagnose stale content or estimate the effect of a refresh.</li>
+</ul>
+</section>
+<section id="actions"><span class="num">06 / Ranked recommendations</span><h2>Check for a shared problem first</h2>
+<p>With 18 picks from one client, I would first ask an analyst to check tracking, indexing and site-wide changes. That single check could affect the decision for most of the batch. The original ranking stays intact for evaluation.</p>
+<figure><div class="tag">Figure 2 · April review queue</div><h3>What the first 20 picks looked like</h3>
+<p class="note">Each number is a review rank. Read left to right, starting at 1. Color shows the historical pattern leading up to April 20.</p>
+<div class="queue" aria-hidden="true"><span class="r">1</span><span class="f">2</span><span class="b">3</span><span class="r">4</span><span class="b">5</span><span class="r">6</span><span class="r">7</span><span class="b">8</span><span class="r">9</span><span class="b">10</span><span class="r">11</span><span class="b">12</span><span class="r">13</span><span class="r">14</span><span class="r">15</span><span class="b">16</span><span class="b">17</span><span class="r">18</span><span class="r">19</span><span class="r">20</span></div>
+<div class="legend"><span class="green"><b>12</b> Rising</span><span class="blue"><b>7</b> In band</span><span class="rust"><b>1</b> Falling</span></div>
+<figcaption>Only rank 2 was already falling by more than 20%, while 12 picks had recently gained more than 20% in impressions.</figcaption>
+<details><summary>Read ranks by reason code</summary><p class="note">RISING — 1, 4, 6, 7, 9, 11, 13, 14, 15, 18, 19, 20.<br>IN_BAND — 3, 5, 8, 10, 12, 16, 17.<br>FALLING — 2.</p></details>
+</figure>
+<h3>How I would review the first three pages</h3>
+<ol>
+<li><strong>Rank 1 · RISING · +73.92%.</strong> Check whether a campaign or seasonal event explains the jump. If the spike was expected, monitor its return toward normal before considering an edit.</li>
+<li><strong>Rank 2 · FALLING · −62.48%.</strong> Check for a persistent, page-specific loss. If tracking is sound, have an editor verify outdated facts and missing coverage before proposing a refresh.</li>
+<li><strong>Rank 3 · IN_BAND · +2.21%.</strong> Check absolute volume and business importance. Monitor another ten days unless an independent issue requires earlier escalation.</li>
+</ol>
+<p>The same three routes apply throughout the queue. Historical momentum above +20% prompts a spike check, below −20% prompts a decay check, and values in between, including both endpoints, prompt monitoring. These codes describe history. They do not explain why a model assigned a particular score.</p>
+<p><a href="https://state-of-seo-2026.flyrank.ai/">FlyRank’s freshness analysis</a> motivated the editorial check. Teams may already prioritize promising pages for updates. This model lacks update dates, so the reviewer must confirm an actual content issue.</p>
+<div class="callout">Budget 3 hours and 20 minutes for 20 initial checks at an assumed ten minutes each. Record the time and confirmed issues before judging the value of the queue.</div>
+<h3>When to pause</h3>
+<p>Three proposed pilot thresholds were crossed. The observed decline rate moved by 40.92 percentage points (threshold 10), outcome coverage was below 90%, and one client exceeded half the batch. Investigate these conditions before expanding the pilot. If any top-20 outcome is missing, report bounds without replacing the page.</p>
+<p>After two complete windows at or below either benchmark, reassess the ranking. If reviewers dismiss more than half of two consecutive batches, revisit the action rules. Compare any retrained model with the original on fresh client-grouped, forward-time data. A person must approve all content changes. Never automate publishing, deletion, redirects, deindexing or model replacement from this score.</p>
+</section>
+<section id="reproduce"><span class="num">07 / Reproducibility</span><h2>Follow the evidence</h2>
+<p>Start with the <a href="https://github.com/farizsalman/ML-FlyRank">project repository</a>. The capstone notebook summarizes public aggregate metrics. The full analysis uses gated warehouse access. To regenerate the results, request access to the <a href="https://huggingface.co/datasets/FlyRank/internship-warehouse">warehouse</a>, store a read token in Colab Secrets as <code>HF_TOKEN</code> and run the linked notebooks in order.</p>
+<div class="links">
+<a href="https://github.com/farizsalman/ML-FlyRank/blob/main/work/notebooks/w03_data_contract.ipynb">03 · Data contract</a>
+<a href="https://github.com/farizsalman/ML-FlyRank/blob/main/work/notebooks/w04_baseline_score.ipynb">04 · Volume rule</a>
+<a href="https://github.com/farizsalman/ML-FlyRank/blob/main/work/notebooks/w05_model.ipynb">05 · Model selection</a>
+<a href="https://github.com/farizsalman/ML-FlyRank/blob/main/work/notebooks/w06_validation_audit.ipynb">06 · Validation audit</a>
+<a href="https://github.com/farizsalman/ML-FlyRank/blob/main/work/notebooks/w07_action_playbook.ipynb">07 · Review queue</a>
+<a href="https://github.com/farizsalman/ML-FlyRank/blob/main/work/notebooks/capstone.ipynb">08 · Capstone notebook</a>
+<a href="https://github.com/farizsalman/ML-FlyRank/blob/main/work/outputs/w06_validation_metrics.json">Validation metrics · JSON</a>
+<a href="https://github.com/farizsalman/ML-FlyRank/blob/main/work/outputs/w07_playbook_metrics.json">Playbook metrics · JSON</a>
+<a href="https://github.com/farizsalman/ML-FlyRank/blob/main/work/figures/w07_decline_comparison.png">Original comparison · PNG</a>
+</div>
+<p class="note">Seed 42 · GroupShuffleSplit with 20% of clients held out · StandardScaler and LogisticRegression with 2,000 maximum iterations. The Week 7 run used Python 3.13.18, DuckDB 1.3.2, pandas 2.2.3, NumPy 2.4.6 and scikit-learn 1.6.1. Figure 1 redraws the validation metrics. Figure 2 uses the ordered, anonymous reason codes in the Week 7 output. Page-level exports stay outside Git.</p>
+</section>
+<section id="credit"><span class="num">08 / Acknowledgments &amp; data credit</span><h2>Acknowledgments</h2>
+<p><a href="https://flyrank.ai">Built on the FlyRank ML Internship dataset</a>.</p>
+<p>I thank the FlyRank team for providing the anonymized warehouse and the internship materials on feature timing, validation and editorial review. The analysis and recommendations are my own interpretation of this sample.</p>
+</section></main></div>
+<footer class="foot"><span>Salman Faris T · Search visibility study</span><a href="#top">Back to top ↑</a></footer>
+</div>
+<script>
+const tabs=document.querySelector('.tabs'),buttons=[...tabs.querySelectorAll('button')],values=[...document.querySelectorAll('[data-count]')],unit=document.querySelector('#unit'),pctNote=unit.textContent;
+tabs.hidden=false;
+values.forEach(el=>el.dataset.pct=el.textContent);
+buttons.forEach((b,i)=>b.addEventListener('click',()=>{
+ buttons.forEach((x,j)=>x.setAttribute('aria-pressed',String(i===j)));
+ values.forEach(el=>el.textContent=i?el.dataset.count:el.dataset.pct);
+ document.querySelector('#mid').textContent=i?'10':'50%';
+ document.querySelector('#end').textContent=i?'20':'100%';
+ unit.textContent=i?'Model and rule show observed declines per 20 picks. The striped bar shows the expected number for 20 random picks from the same observed set.':pctNote;
+}));
+const links=[...document.querySelectorAll('nav a')];
+function highlight(){const active=links.filter(a=>document.querySelector(a.hash).getBoundingClientRect().top<130).pop();links.forEach(a=>a===active?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'))}
+window.addEventListener('scroll',highlight,{passive:true});highlight()
+</script>
+</body></html>
