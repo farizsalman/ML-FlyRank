@@ -1,0 +1,52 @@
+{
+  "author": "Salman Faris T",
+  "project": "Webpage Performance Decline Prioritization",
+  "warehouse_release": "v20260703",
+  "warehouse_table_rows": 78835655,
+  "daily_rows_examined": 20266108,
+  "model": "Multiclass Logistic Regression",
+  "seed": 42,
+  "review_capacity": 20,
+  "validation_results": {
+    "Grouped March": {
+      "n": 13325,
+      "clients": 7,
+      "overlap": 0,
+      "base_rate": 0.2381238274,
+      "rule_P20": 0.25,
+      "hits": 10,
+      "model_P20": 0.5,
+      "dummy_F1": 0.1360085227,
+      "macro_F1": 0.2800703014,
+      "rule_hits": 5,
+      "expected_random": 4.7624765479999995,
+      "gap_pp": 26.18761726
+    },
+    "Grouped April": {
+      "n": 12429,
+      "clients": 7,
+      "overlap": 0,
+      "base_rate": 0.6473569877,
+      "rule_P20": 0.25,
+      "hits": 13,
+      "model_P20": 0.65,
+      "dummy_F1": 0.1021192138,
+      "macro_F1": 0.1950660082,
+      "rule_hits": 5,
+      "expected_random": 12.947139754000002,
+      "gap_pp": 0.26430122999999694
+    }
+  },
+  "eligible_webpages": 14868,
+  "observable_webpages": 12429,
+  "outcome_coverage": 0.835956416464891,
+  "top20_reason_distribution": {
+    "FALLING": 1,
+    "RISING": 12,
+    "IN_BAND": 7
+  },
+  "largest_client_share": 0.9,
+  "human_review_required": true,
+  "automatic_retraining": false,
+  "june_holdout_used": false
+}
