@@ -1,4 +1,114 @@
-# FlyRank ML Internship — Starter Repo
+# Webpage Performance Decline Prioritization
+
+**Salman Faris T | FlyRank Machine Learning Internship**
+
+[![Research Paper](https://img.shields.io/badge/Research_Paper-Read_Online-00796B?style=for-the-badge)](https://farizsalman.github.io/ML-FlyRank/)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/farizsalman/ML-FlyRank/blob/main/work/notebooks/capstone.ipynb)
+
+## Project Overview
+
+Which 20 pages should a content team review first?
+
+This research investigates whether machine learning can
+improve webpage review prioritization using historical
+search performance signals under a fixed investigation budget.
+
+Developed as part of the FlyRank Machine Learning Internship,
+the project examines 20,266,108 daily Google Search Console
+records across March and April 2026, using the Freestyle
+Growth, Recovery and Momentum Prediction research lane.
+
+## Research Methodology
+
+- Warehouse querying and aggregation using DuckDB and SQL.
+- Five historical search performance features.
+- Four-class performance prediction.
+- Logistic Regression and Random Forest model comparison.
+- Historical impression-volume ranking baseline.
+- Client-grouped cross-validation.
+- Forward-time evaluation on April data.
+- Controlled feature leakage experiments.
+- Human-reviewed ranked content recommendations.
+
+## Key Results
+
+| Metric | March 2026 | April 2026 |
+|---|---:|---:|
+| Evaluated webpages | 13,325 | 12,429 |
+| Volume baseline Precision@20 | 25% | 25% |
+| Logistic Regression Precision@20 | 50% | 65% |
+| Observed decline base rate | 23.81% | 64.74% |
+| Model advantage over random expectation | +26.19 pp | +0.26 pp |
+| Macro F1 | 0.2801 | 0.1951 |
+
+![Decline ranking performance across evaluation periods](work/figures/w07_decline_comparison.png)
+
+The model outperformed the historical impression-volume
+baseline in both evaluation periods. However, its April
+performance barely exceeded the underlying decline rate.
+
+These results provide directional evidence for
+human-reviewed content prioritization while highlighting
+limitations related to temporal variation, outcome
+availability and client concentration.
+
+## Technology Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+## Research Journey
+
+| Week | Research stage | Notebook |
+|---|---|---|
+| 1 | Research question | [View](work/notebooks/w01_research_question.ipynb) |
+| 2 | ML task framing | [View](work/notebooks/w02_ml_task_framing.ipynb) |
+| 3 | Data contract and leakage experiment | [View](work/notebooks/w03_data_contract.ipynb) |
+| 4 | Signal audit and baseline | [View](work/notebooks/w04_baseline_score.ipynb) |
+| 5 | Model development | [View](work/notebooks/w05_model.ipynb) |
+| 6 | Validation and leakage audit | [View](work/notebooks/w06_validation_audit.ipynb) |
+| 7 | Content action playbook | [View](work/notebooks/w07_action_playbook.ipynb) |
+| 8 | Capstone research and storytelling | [View](work/notebooks/capstone.ipynb) |
+
+## Research Artifacts
+
+- [Published research paper](https://farizsalman.github.io/ML-FlyRank/)
+- [Capstone notebook](work/notebooks/capstone.ipynb)
+- [Validation metrics](work/outputs/w06_validation_metrics.json)
+- [Action playbook metrics](work/outputs/w07_playbook_metrics.json)
+- [Capstone metrics](work/outputs/capstone_metrics.json)
+- [Research figures](work/figures/)
+
+## Responsible Use and Reproducibility
+
+This project is an experimental decision-support system,
+not a production-ready automated content modification engine.
+
+The underlying warehouse requires authorized Hugging Face
+access. Raw warehouse exports and access credentials are
+excluded from the public repository.
+
+The notebooks document the data contract, feature
+definitions, model configuration, validation methodology,
+research limitations and recommendation logic.
+
+June 2026 remains unused in this study.
+
+## Data Credit
+
+Built on the [FlyRank ML Internship dataset](https://flyrank.ai).
+
+---
+
+## Original FlyRank Internship Documentation
+
+
+### FlyRank ML Internship — Starter Repo
 
 **Applied Search Intelligence: Google Search Ranking & Discoverability**
 
